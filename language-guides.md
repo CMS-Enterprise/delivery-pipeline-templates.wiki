@@ -2,7 +2,6 @@
 
 These language guides are a collection of resources developers can use based on their chosen tech stack, framework or programming language.
 
-
 ---
 # Java
 Java is a popular object-oriented programming language that can be run on pretty much any device.
@@ -18,6 +17,8 @@ The JVM takes the bytecode and translates it to machine code targeted for the un
 **Java Runtime Environment (JRE)**:
 The JRE also has the necessary library files to run a Java application.
 Once the application is packaged, only a JRE for the target operating system is required.
+
+![Java Source Code to Bytecode](https://github.com/user-attachments/assets/ceea6afc-fad5-47d7-95c6-8f9c69240545)
 
 ## Package Managers & Build Tools
 
