@@ -80,3 +80,41 @@ Backed by Amazon, Corretto is a distribution of OpenJDK with patches designed to
 AdoptOpenJDK is backed by the Eclipse Adoptium project and provides OpenJDK binaries built, tested, and distributed by its community.
 
 It has the same downsides as OpenJDK with a bit of additional community support.
+
+---
+# Python
+Python is a high-level, interpreted programming language known for its simplicity and readability.
+
+Python source code is compiled into bytecode, a `.pyc` file, and then executed by the python virtual machine included with the interpreter.
+
+## Package Management & Virtual Environments
+
+Virtual Environments are essential for python for the following reasons:
+
+- **Isolation of Dependencies**: Different projects may require different versions of the same package.
+Installing packages globally can also conflict with system-wide applications that use python.
+- **Reproducibility**: Python is not statically compiled so the dependencies are assumed to be on the execution system.
+Without a virtual environment, there is no way to guarantee that the package versons match between the dev and prod environments.
+- **Upgrades & Rollbacks**: Using a package manager makes it easy to upgrade packages when new versions are released and also rollback if an upgrade breaks the software.
+
+**pip**: The default package manager for python used to install dependencies and libraries from the Python Package Index (PyPI).
+
+**conda**: A package and environment manager commonly used with the Anaconda distribution, common in scientific computing and data science.
+
+**poetry**: A package manager with more advanced dependency resolution techniques compared to pip with automatic environment management.
+
+## Pipenv
+
+[Pipenv](https://pipenv.pypa.io/en/latest/)
+
+The officially recommended tool for managing dependencies and virtual environments by the Python Packaging Authority.
+It replaces the traditional `requirement.txt` dependency list with a `Pipfile` and also includes a `Pipfile.lock` which ensures deterministic and reproducable builds.
+It automatically creates virtual environments to target specific versions of Python should that be required.
+
+## Poetry
+
+[Python Poetry](https://python-poetry.org/)
+
+Poetry is a modern third-party tool developers use to manage dependencies and automatic virtual environments.
+There is significant overlap with pipenv in terms of features but poetry has a few more features specifically for publishing packages on PyPI.
+It uses the `pyproject.toml` file for project configuration and dependency declaration and `poetry.lock` for reproducibility.
