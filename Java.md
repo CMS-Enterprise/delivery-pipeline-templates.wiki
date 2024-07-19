@@ -1,3 +1,0 @@
-# Java Language Guide
-
-## Introduction
