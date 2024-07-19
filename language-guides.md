@@ -87,6 +87,8 @@ Python is a high-level, interpreted programming language known for its simplicit
 
 Python source code is compiled into bytecode, a `.pyc` file, and then executed by the python virtual machine included with the interpreter.
 
+![Python Source Code](https://github.com/user-attachments/assets/58cd7a46-13a8-43b0-a787-e0b1a093f602)
+
 ## Package Management & Virtual Environments
 
 Virtual Environments are essential for python for the following reasons:
