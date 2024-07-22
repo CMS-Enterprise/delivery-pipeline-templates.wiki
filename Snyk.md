@@ -4,7 +4,7 @@
 
 ## Integration with Jenkins
 
-## Snyk SAST Scanning
+## Snyk Image Vulnerability Scan
 
 ## Snyk SBOM Generation
 
