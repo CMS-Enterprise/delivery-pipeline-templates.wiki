@@ -1,13 +1,15 @@
+# Introduction
+
 # SonarQube Integration
 
-## Onboarding
+# Onboarding
 
-## New Repository Integraton
+# New Repository Integraton
 
-## Adding Code Coverage and Quality Gates
+# Adding Code Coverage and Quality Gates
 
-### Java Code Coverage
+## Java Code Coverage
 
-### Python Code Coverage
+## Python Code Coverage
 
-## References
+# References
