@@ -1,13 +1,13 @@
-# Snyk
+# Introduction
 
-## Vulerability Mangement
+# Vulerability Mangement
 
-## Integration with Jenkins
+# Integration with Jenkins
 
-## Snyk Image Vulnerability Scan
+# Snyk Image Vulnerability Scan
 
-## Snyk SBOM Generation
+# Snyk SBOM Generation
 
-## Snyk Dashboard
+# Snyk Dashboard
 
-## References
+# References
