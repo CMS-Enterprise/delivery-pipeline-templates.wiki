@@ -98,9 +98,127 @@ This document outlines the steps needed to create an API token or authentication
 ![Picture9](https://github.com/user-attachments/assets/e959cd5c-6239-4eec-80ad-7824ba4babdf)
 
 
+**6. Prepare `auths.json` for Jenkins:**
 
+      * Save the content of the **`auths.json`** section to a file.
+
+      * Edit the file to update the URL by removing the https and subdomain portion of the URL so that it reads as: [artifactory.cloud.cms.gov](artifactory.cloud.cms.gov), then save the file.
+
+      * This edited **`auths.json`** will be used for authentication in Jenkins.
+
+## Token Rotation:
+
+To ensure security, it is important to rotate tokens if they are leaked or compromised. Follow these steps to generate a new token and revoke the compromised one:
+
+**1. Log in as the Service Account:**
+
+       * Access Artifactory using the service account credentials.
+
+**2. Revoke the Compromised Token:**
+
+      * Click on the **Welcome** dropdown menu and select **Edit Profile**.
+
+![Picture10](https://github.com/user-attachments/assets/998ff835-efa5-4d32-b3b7-b57e72055500)
+
+
+      * Enter the account password to unlock the profile for editing.
+
+      * You will see a list of identity tokens. Select the compromised token and click **Revoke**.
+
+
+![Picture11](https://github.com/user-attachments/assets/c1891a0e-3991-4822-886c-84d4851bf72b)
+
+
+**3. Generate a New Token:**
+
+      * Follow the steps outlined in the previous section to generate a new token:
+
+      * Navigate to **Artifactory** and select **Artifacts**.
+
+      * Click on **"Set Me Up"** in the top-right corner to open the Docker client setup dialog.
+
+      * Enter the account password to generate a new token.
+
+      * Click **Generate Token and Create Instructions** to obtain the new Base64-encoded token and **`auths.json`**.
+
+ 
+**4. Update Authentication:**
+
+       * Save the updated **`auths.json`** and ensure it reflects the new token. This file will need to be reloaded into Jenkins or any other system that uses it for authentication.
+
+By following these steps, you can effectively manage token security and maintain access control.
 
 
 # Jenkins Integration
 
-# References
+ **To integrate your `auths.json` file with Jenkins, follow these steps:**
+
+##  For New Credentials
+
+**1. Log In to Jenkins:**
+
+      * Access your Jenkins instance with your EUA credentials.
+
+**2. Select Your Project:**
+
+      * Navigate to the project for which the `auths.json` file was created.
+
+**3. Add New Credentials:**
+
+      * From the Jenkins main menu on the left side, select **Manage Jenkins**.
+
+![Picture12](https://github.com/user-attachments/assets/5e94f1aa-2834-466d-b629-952d6a66afa6)
+
+
+      * In the **Security** section, click on **Credentials**.
+
+      * In the **Stores scoped to Jenkins** section, select **Global**.
+
+![Picture13](https://github.com/user-attachments/assets/13013654-de15-459f-8bc1-f9933b5a8144)
+
+
+      * On the **Global credentials (unrestricted)** screen, click **Add Credentials** in the top right corner.
+
+![Picture14](https://github.com/user-attachments/assets/85faef12-469b-4991-b800-adfc34be5a7e)
+
+
+      * From the **Kind** dropdown menu, choose **Secret file**.
+
+![Picture15](https://github.com/user-attachments/assets/ed95f455-bb37-4111-a6d6-53f8504b1b98)
+
+
+      * In the **ID** field, enter a descriptive name, e.g., **`artifactory-rw-token-docker-json`**.
+
+      * In the **Description** field, input a relevant description, e.g., _**`Docker config JSON with a token credentials for ado-jfrog-rw service account`**_.
+
+      * Under the **File** section, browse to select the `auths.json` file you prepared.
+
+      * Click **OK** to create the new credentials.
+
+
+![Picture16](https://github.com/user-attachments/assets/2f6bb80d-4e9b-4283-91f8-18fde163030b)
+
+
+      * Click **create** to create the new credential
+
+
+## Updating An Existing Credentials
+
+**1. Locate Existing Credential:**
+
+      * Go to Manage Jenkins and then Credentials.
+
+       * Find the existing credential you want to update in the list.
+ 
+**2. Update Credential:**
+
+      * Click **Update** next to the credential.
+
+      * Select the **Replace** option to upload the new `auths.json` file.
+
+      * Click **Save** to apply the changes.
+
+ 
+By following these steps, you ensure that Jenkins has the latest authentication information from your `auths.json` file, either by adding new credentials or updating existing ones.
+
+
