@@ -92,7 +92,7 @@ This document outlines the steps needed to create an API token or authentication
 ![Picture8](https://github.com/user-attachments/assets/5b0c49ef-7cb8-446b-8b5d-a93b992f57e7)
 
 
-       * This action will produce a Base64-encoded token and the `auths.json` sections.
+       *  This action will produce a Base64-encoded token and the `auths.json` sections.
 
 
 ![Picture9](https://github.com/user-attachments/assets/e959cd5c-6239-4eec-80ad-7824ba4babdf)
