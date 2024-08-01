@@ -6,12 +6,13 @@ This document outlines the steps needed to create an API token or authentication
 1. Log in to Artifactory using your EAU account. Note that while some packages may be visible without logging in, full access to all features requires authentication. You can log in here: ([https://artifactory.cloud.cms.gov/](https://artifactory.cloud.cms.gov/)).
 2. After logging in, use the dropdown menu at the top of the page to select the project you want to manage. This will provide you with an additional user interface for managing the project.
 
-      
-![Picture1](https://github.com/user-attachments/assets/55abb30b-a529-47fb-8b13-33e7c0e0d3c1)
+![image](https://github.com/user-attachments/assets/376c5437-d48a-4f33-879f-5759df302938)
+
 
 3. Locate the **Applications** tab. Click on the gear icon to access the **Project Settings**.
 
-![Picture2](https://github.com/user-attachments/assets/d01f884e-3ca8-49f2-8b0a-5449d80089b2)
+![image](https://github.com/user-attachments/assets/4c44ab53-de0d-42a5-9357-7482c341396a)
+
 
 ## Creating a Local Repository:
 1. Navigate to **Project Settings**.
@@ -20,11 +21,13 @@ This document outlines the steps needed to create an API token or authentication
 
 3. Select **Local Repositories**.
 
-![Picture3](https://github.com/user-attachments/assets/acfdf6ff-ef2d-4143-b5be-6923c6d6cf69)
+![image](https://github.com/user-attachments/assets/299d4f81-5b5b-4ca2-bcb1-7a9d6aead84e)
+
 
 4. In the **Package Type** options, choose **Docker** as the container registry type.
 
-![Picture4](https://github.com/user-attachments/assets/84734e58-2761-4c46-be3e-3abdff8da424)
+![image](https://github.com/user-attachments/assets/bef98b72-5055-43e3-8e9b-f367abbd2a47)
+
 
 
 5. In the dialog box that appears, enter a unique name for the **Repository Key**, ensuring it includes a prefix related to your project name.
@@ -34,23 +37,25 @@ This document outlines the steps needed to create an API token or authentication
 7. Click **Create Local Repository**.
 
 
-![Picture5](https://github.com/user-attachments/assets/499f37ef-f16b-4478-b844-13a2df73e7aa)
+![image](https://github.com/user-attachments/assets/0c3bed4e-692d-4179-8709-95c28a8903a8)
+
 
 ## Generating API for Registry Access:
 **1. Verify Registry and Service Account Creation:**
 
        *  Ensure that the registry exists, and the service account has been created. The account names should follow the format:
 
-          `<org>-<projectname>-jfrog-rw` (read-write)
+  * `<org>-<projectname>-jfrog-rw` (read-write)
 
-           `<org>-<projectname>-jfrog-ro` (read-only)
+  * `<org>-<projectname>-jfrog-ro` (read-only)
 
        *  In the project settings view select User Management, the members
 
        *  On the right side with project members list, do a search with Jfrog to list service accounts with Jfrog.
 
 
-![Picture6](https://github.com/user-attachments/assets/ca2fc36b-1cc1-43d4-a48f-5e8454a14a41)
+![image](https://github.com/user-attachments/assets/c85efeb3-fe0c-4373-9ce0-6fc62c152237)
+
 
 **2. Retrieve Service Account Credentials:**
 
@@ -77,7 +82,8 @@ This document outlines the steps needed to create an API token or authentication
 
 
  
-        ![Picture7](https://github.com/user-attachments/assets/6a2e1c3f-4e7f-4192-9928-5da1150d85a5)
+      
+![image](https://github.com/user-attachments/assets/c391db7a-3ca5-456d-925c-cac63c4abec7)
 
 
 
@@ -89,12 +95,13 @@ This document outlines the steps needed to create an API token or authentication
 
        * Click **Generate Token** and **Create instructions**.
 
-![Picture8](https://github.com/user-attachments/assets/5b0c49ef-7cb8-446b-8b5d-a93b992f57e7)
+![image](https://github.com/user-attachments/assets/ed991b4c-dd5e-40f2-893f-a99f25f22198)
+
 
 
   * This action will produce a Base64-encoded token and the auths.json sections.
 
-![Picture9](https://github.com/user-attachments/assets/e959cd5c-6239-4eec-80ad-7824ba4babdf)
+![image](https://github.com/user-attachments/assets/53343698-bf3b-4c85-beeb-d23c68c9ee3e)
 
 
 **6. Prepare `auths.json` for Jenkins:**
@@ -117,7 +124,8 @@ To ensure security, it is important to rotate tokens if they are leaked or compr
 
       * Click on the **Welcome** dropdown menu and select **Edit Profile**.
 
-![Picture10](https://github.com/user-attachments/assets/998ff835-efa5-4d32-b3b7-b57e72055500)
+![image](https://github.com/user-attachments/assets/598d3d4c-9cb4-4d92-a5b2-d9befc5be7de)
+
 
 
       * Enter the account password to unlock the profile for editing.
@@ -125,7 +133,8 @@ To ensure security, it is important to rotate tokens if they are leaked or compr
  * You will see a list of identity tokens. Select the compromised token and click **Revoke**.
 
 
-![Picture11](https://github.com/user-attachments/assets/c1891a0e-3991-4822-886c-84d4851bf72b)
+![image](https://github.com/user-attachments/assets/0a786d9b-0c8b-4b91-b52b-999b192ae4f0)
+
 
 
 **3. Generate a New Token:**
@@ -166,24 +175,28 @@ By following these steps, you can effectively manage token security and maintain
 
       * From the Jenkins main menu on the left side, select **Manage Jenkins**.
 
-![Picture12](https://github.com/user-attachments/assets/5e94f1aa-2834-466d-b629-952d6a66afa6)
+![image](https://github.com/user-attachments/assets/1b32a139-0311-4799-9894-9030d1591e8f)
+
 
 
       * In the **Security** section, click on **Credentials**.
 
       * In the **Stores scoped to Jenkins** section, select **Global**.
 
-![Picture13](https://github.com/user-attachments/assets/13013654-de15-459f-8bc1-f9933b5a8144)
+![image](https://github.com/user-attachments/assets/33a2db05-225e-43c8-b8fb-bf9c78ce75a1)
+
 
 
       * On the **Global credentials (unrestricted)** screen, click **Add Credentials** in the top right corner.
 
-![Picture14](https://github.com/user-attachments/assets/85faef12-469b-4991-b800-adfc34be5a7e)
+![image](https://github.com/user-attachments/assets/555aa473-7111-43fc-860e-7e2c30018606)
+
 
 
       * From the **Kind** dropdown menu, choose **Secret file**.
 
-![Picture15](https://github.com/user-attachments/assets/ed95f455-bb37-4111-a6d6-53f8504b1b98)
+![image](https://github.com/user-attachments/assets/337fcfdf-c2d3-485f-8731-3afd6db218a0)
+
 
 
       * In the **ID** field, enter a descriptive name, e.g., **`artifactory-rw-token-docker-json`**.
@@ -195,7 +208,8 @@ By following these steps, you can effectively manage token security and maintain
       * Click **OK** to create the new credentials.
 
 
-![Picture16](https://github.com/user-attachments/assets/2f6bb80d-4e9b-4283-91f8-18fde163030b)
+![image](https://github.com/user-attachments/assets/fdfd699a-983b-4697-b332-7656152e64c5)
+
 
 
       * Click **create** to create the new credential
