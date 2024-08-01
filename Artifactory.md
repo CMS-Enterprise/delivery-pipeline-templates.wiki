@@ -153,7 +153,7 @@ By following these steps, you can effectively manage token security and maintain
 
  **To integrate your `auths.json` file with Jenkins, follow these steps:**
 
-##  For New Credentials
+##  Creating New Credential
 
 **1. Log In to Jenkins:**
 
