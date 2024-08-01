@@ -41,9 +41,9 @@ This document outlines the steps needed to create an API token or authentication
 
        *  Ensure that the registry exists, and the service account has been created. The account names should follow the format:
 
-             `<org>-<projectname>-jfrog-rw` (read-write)
+          `<org>-<projectname>-jfrog-rw` (read-write)
 
-             `<org>-<projectname>-jfrog-ro` (read-only)
+           `<org>-<projectname>-jfrog-ro` (read-only)
 
        *  In the project settings view select User Management, the members
 
@@ -92,8 +92,7 @@ This document outlines the steps needed to create an API token or authentication
 ![Picture8](https://github.com/user-attachments/assets/5b0c49ef-7cb8-446b-8b5d-a93b992f57e7)
 
 
-       *  This action will produce a Base64-encoded token and the auths.json sections.
-
+  * This action will produce a Base64-encoded token and the auths.json sections.
 
 ![Picture9](https://github.com/user-attachments/assets/e959cd5c-6239-4eec-80ad-7824ba4babdf)
 
@@ -123,7 +122,7 @@ To ensure security, it is important to rotate tokens if they are leaked or compr
 
       * Enter the account password to unlock the profile for editing.
 
-      * You will see a list of identity tokens. Select the compromised token and click **Revoke**.
+ * You will see a list of identity tokens. Select the compromised token and click **Revoke**.
 
 
 ![Picture11](https://github.com/user-attachments/assets/c1891a0e-3991-4822-886c-84d4851bf72b)
