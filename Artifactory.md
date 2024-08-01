@@ -61,11 +61,11 @@ This document outlines the steps needed to create an API token or authentication
 
        * In AWS Secrets Manager, search for **"Jfrog"** to locate the credentials. Retrieve the read-write credentials, as these are used for both pulling containers from and writing to the registry by the delivery section of the pipeline.
 
-**2. Log in to Artifactory:**
+**3. Log in to Artifactory:**
 
        Use the credentials retrieved from Secrets Manager (username and password) to log in to Artifactory.
  
-**3. Access Project and Generate Token:**
+**4. Access Project and Generate Token:**
 
        * Once logged in, switch to the relevant project.
 
@@ -79,6 +79,23 @@ This document outlines the steps needed to create an API token or authentication
  
         ![Picture7](https://github.com/user-attachments/assets/6a2e1c3f-4e7f-4192-9928-5da1150d85a5)
 
+
+
+**5. Generate and Save Token:**
+
+       * On the **Set Up a Docker Client** dialog screen select the project container e.g. **“ado-containers”** from the drop-down menu
+
+       * Enter the password obtained from Secrets Manager to generate a token in the box next to the **Generate Token and Create instructions tab**.
+
+       * Click **Generate Token** and **Create instructions**.
+
+![Picture8](https://github.com/user-attachments/assets/5b0c49ef-7cb8-446b-8b5d-a93b992f57e7)
+
+
+       * This action will produce a Base64-encoded token and the `auths.json` sections.
+
+
+![Picture9](https://github.com/user-attachments/assets/e959cd5c-6239-4eec-80ad-7824ba4babdf)
 
 
 
