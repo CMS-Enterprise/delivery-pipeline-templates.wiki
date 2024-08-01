@@ -40,7 +40,7 @@ This document outlines the steps needed to create an API token or authentication
 ![image](https://github.com/user-attachments/assets/0c3bed4e-692d-4179-8709-95c28a8903a8)
 
 
-## Generating API for Registry Access:
+## Generating API Token:
 **1. Verify Registry and Service Account Creation:**
 
        *  Ensure that the registry exists, and the service account has been created. The account names should follow the format:
@@ -59,9 +59,7 @@ This document outlines the steps needed to create an API token or authentication
 
 **2. Retrieve Service Account Credentials:**
 
-      * Log in to Artifactory using the service account credentials stored in AWS Secrets Manager.
-
-      * Use the **Cloudtamer** to login into AWS account and access the project in question with the application admin profile for web access to 
+      * Use **Cloudtamer** to login into AWS account and access the project in question with the application admin profile for web access to 
         access secrets manager
 
        * In AWS Secrets Manager, search for **"Jfrog"** to locate the credentials. Retrieve the read-write credentials, as these are used for both pulling containers from and writing to the registry by the delivery section of the pipeline.
