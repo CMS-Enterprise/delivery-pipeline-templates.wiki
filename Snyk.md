@@ -80,7 +80,7 @@ Now, the Delivery pipeline is configured to run Snyk scans.
 ## Generating an SBOM with Snyk CLI:
 
 **1. Install the Snyk CLI:**
-* Follow the instructions for installing the Snyk CLI based on your operating system at this link: [Install or Update the Snyk CLI](https://docs.snyk.io/snyk-cli/install-or-update-the-snyk-cli).
+* Follow the instructions for installing the Snyk CLI based on your operating system please see link in the reference sections.
 
 **2. Authenticate:**
 * Log in to Snyk from the command line to link your account:
@@ -112,6 +112,8 @@ Now, the Delivery pipeline is configured to run Snyk scans.
 **Note:** The --format option specifies the type of document you wish to generate.
 
 ## Configure  Jenkins Cloudbees SDA to Generate SBOM:
+
+See Steps in the **[Configure Jenkins Jobs to Run Snyk Scans](https://github.com/CMS-Enterprise/delivery-pipeline-templates/wiki/Snyk#configure-jenkins-jobs-to-run-snyk-scans)**
  
 * Login to Jenkins CloudBees SDA with EUD ID
 
@@ -143,3 +145,5 @@ Now, the Delivery pipeline is configured to run Snyk scans.
 # Snyk Dashboard
 
 # References
+
+[Install or Update the Snyk CLI](https://docs.snyk.io/snyk-cli/install-or-update-the-snyk-cli).
