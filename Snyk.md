@@ -115,33 +115,6 @@ Now, the Delivery pipeline is configured to run Snyk scans.
 
 See Steps in the **[Configure Jenkins Jobs to Run Snyk Scans](https://github.com/CMS-Enterprise/delivery-pipeline-templates/wiki/Snyk#configure-jenkins-jobs-to-run-snyk-scans)**
  
-* Login to Jenkins CloudBees SDA with EUD ID
-
- 
-![Jes1](https://github.com/user-attachments/assets/e6a3486a-0ea4-4fa2-9b8c-e81599f0cd4e)
-
-
-* Navigate to the delivery pipeline in question then open it
-
-* Click on the configure option in the left pane as shown in  the dialog screen below
-
-
-![Jes2](https://github.com/user-attachments/assets/e6256475-a4bc-4d5b-9d2f-af31fdc1a172)
-
-
-* In the configure dialog screen fill in the following options as shown below then click save.
-
-     * Snyk API Token: **Snyk API key for the <Catalog_name> org**
-
-     * Snyk Project Name: **<Catalog_name>/<Project_name>**
-
-     * Vulnerability Severity Threshold:  **High**
-
-     * SBOM Format: **cyclonedx1.5+json**
-
-![Jes3](https://github.com/user-attachments/assets/05da8a3d-a95a-4455-896d-c9741228f6c6)
-
-
 # Snyk Dashboard
 
 # References
