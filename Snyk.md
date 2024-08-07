@@ -14,11 +14,19 @@ Once logged in to Snyk, select the organization for which you want to create a s
 
 1. Log in to **Snyk**.
 2. In the organization dashboard, go to the **Settings** menu, usually found in the sidebar.
+<img width="426" alt="snyk settings" src="https://github.com/user-attachments/assets/2a784bdc-c5e8-4c6c-ba08-83c4a82d0ee0">
+
 3. Click on the **Service Accounts** tab.
+<img width="745" alt="Snyk SA menu" src="https://github.com/user-attachments/assets/bcaa6d6b-25ce-42fd-a958-3134a51d1207">
+
 4. In the **Create a new service account** section, enter a name for the service account.
+<img width="1337" alt="Create SA Snyk" src="https://github.com/user-attachments/assets/2a1c94cc-f896-493b-afa2-2976c6c0accd">
+
 5. Choose **Org Project Manager** as the Role from the dropdown menu.
 6. Click on **Create**.
 7. A Snyk API token will be generated when the account is created.
+<img width="1344" alt="Snyk API Token" src="https://github.com/user-attachments/assets/9104a8b6-333a-43b6-8579-63ab309ade7f">
+
 8. Copy and securely store the API token, as it will only be displayed once. This token is crucial for integrating the service account with Jenkins.
 
 ## Store Snyk API Token in Jenkins
