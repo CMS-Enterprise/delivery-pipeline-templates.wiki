@@ -34,10 +34,20 @@ Once logged in to Snyk, select the organization for which you want to create a s
 1. Log in to Jenkins and select the Managed Controller you want to integrate with Snyk.
 2. From the Jenkins dashboard, click on **Manage Jenkins** on the left-hand menu.
 3. Click on **Credentials** from the list of options in the **Security** section.
+<img width="1660" alt="Manage jenkins credentials" src="https://github.com/user-attachments/assets/c9f4007f-1a1d-459d-ad99-ddf3b20576fb">
+
 4. Scroll down to **Stores scoped to Jenkins** and select **System**.
+<img width="518" alt="System" src="https://github.com/user-attachments/assets/6d87bea7-e371-4c1b-9942-f59bb8818d30">
+
 5. Click on **Global credentials (unrestricted)** on the new dashboard.
+<img width="1128" alt="Global" src="https://github.com/user-attachments/assets/d36ccc51-fe86-461f-be4b-214f0ca283e5">
+
 6. Click on **Add Credentials** in the top-right corner of the dashboard.
+<img width="1398" alt="Add Creds" src="https://github.com/user-attachments/assets/1a266ae1-dfd7-4dd8-b72a-47aa1a9225d8">
+
 7. A dashboard called **New Credentials** will open.
+<img width="1416" alt="New Creds" src="https://github.com/user-attachments/assets/65bb1ef7-47e8-497e-a507-fa2bb1304c8c">
+
 8. In the dropdown for **Kind**, choose **Secret Text**.
 9. Select **Global** as the Scope.
 10. Paste the Snyk API token into the **Secret** field.
