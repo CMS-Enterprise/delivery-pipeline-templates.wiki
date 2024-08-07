@@ -61,7 +61,11 @@ Assuming you have already created a **Delivery** pipeline for your project from 
 
 1. Go to the Delivery Pipeline dashboard.
 2. Click on **Configure** in the left-hand menu.
+<img width="432" alt="Delivery configure menu" src="https://github.com/user-attachments/assets/062d62c5-9339-4fdb-a460-5b53780be73e">
+
 3. Scroll down to find **Snyk API Token**.
+<img width="1133" alt="Delivery Snyk Config" src="https://github.com/user-attachments/assets/67a64cea-db60-404c-8dad-a497f166d318">
+
 4. From the dropdown, select the Snyk API token secret ID you created earlier.
 5. Specify a unique project name in **Snyk Project Name**. This is the name of the Snyk project to associate the container image scan with. The Snyk project name should be unique within the Snyk Organization.
 6. Type **medium** in **Vulnerability Severity Threshold**. This sets the minimum severity level of vulnerabilities that will cause the build to fail if detected (options: low, medium, high, critical).
