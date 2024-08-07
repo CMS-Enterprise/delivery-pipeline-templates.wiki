@@ -113,7 +113,7 @@ Now, the Delivery pipeline is configured to run Snyk scans.
 
 ## Configure  Jenkins Cloudbees SDA to Generate SBOM:
 
-See Steps in the **[Configure Jenkins Jobs to Run Snyk Scans](https://github.com/CMS-Enterprise/delivery-pipeline-templates/wiki/Snyk#configure-jenkins-jobs-to-run-snyk-scans)**
+Follow steps in the **[Configure Jenkins Jobs to Run Snyk Scans](https://github.com/CMS-Enterprise/delivery-pipeline-templates/wiki/Snyk#configure-jenkins-jobs-to-run-snyk-scans)**
  
 # Snyk Dashboard
 
