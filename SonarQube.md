@@ -26,7 +26,8 @@ Maven generates the coverage file in the `target` directory post unit test run.
           steps {
             container('maven') {
               dir('java-server') {
-                sh 'mvn --no-transfer-progress test'
+                sh 'mvn --no-transfer-progress test' # <--- Generate Test Coverage file
+                archiveArtifacts artifacts: 'target/**/*', allowEmptyArchive: true # <--- Archive Test Coverage
               }
             }
           }
@@ -41,7 +42,7 @@ Maven generates the coverage file in the `target` directory post unit test run.
                 string(name: 'git_branch', value: "${env.GIT_BRANCH}"),
                 string(name: 'copy_artifacts_job_name', value: "${env.JOB_NAME}"),
                 string(name: 'copy_artifacts_build_number', value: "${env.BUILD_NUMBER}"),
-                string(name: 'copy_artifacts_filter', value: 'target/**/*')
+                string(name: 'copy_artifacts_filter', value: 'target/**/*') # <--- Pass as SAST Pipeline Parameter
               ]
 
               if (env.CHANGE_ID) {
