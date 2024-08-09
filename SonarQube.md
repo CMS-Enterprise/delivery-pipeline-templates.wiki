@@ -26,8 +26,8 @@ Maven generates the coverage file in the `target` directory post unit test run.
           steps {
             container('maven') {
               dir('java-server') {
-                sh 'mvn --no-transfer-progress test' # <--- Generate Test Coverage file
-                archiveArtifacts artifacts: 'target/**/*', allowEmptyArchive: true # <--- Archive Test Coverage
+                sh 'mvn --no-transfer-progress test' // <--- Generate Test Coverage file
+                archiveArtifacts artifacts: 'target/**/*', allowEmptyArchive: true // <--- Archive Test Coverage
               }
             }
           }
@@ -42,7 +42,7 @@ Maven generates the coverage file in the `target` directory post unit test run.
                 string(name: 'git_branch', value: "${env.GIT_BRANCH}"),
                 string(name: 'copy_artifacts_job_name', value: "${env.JOB_NAME}"),
                 string(name: 'copy_artifacts_build_number', value: "${env.BUILD_NUMBER}"),
-                string(name: 'copy_artifacts_filter', value: 'target/**/*') # <--- Pass as SAST Pipeline Parameter
+                string(name: 'copy_artifacts_filter', value: 'target/**/*') // <--- Pass as SAST Pipeline Parameter
               ]
 
               if (env.CHANGE_ID) {
@@ -67,8 +67,8 @@ Maven generates the coverage file in the `target` directory post unit test run.
       steps {
         container('go') {
           dir('go-server') {
-            sh 'go test -coverprofile=coverage.out ./...' # <--- Generate Coverage File
-            archiveArtifacts artifacts: "coverage.out", allowEmptyArchive: true # <--- Create an Archive of the file
+            sh 'go test -coverprofile=coverage.out ./...' // <--- Generate Coverage File
+            archiveArtifacts artifacts: "coverage.out", allowEmptyArchive: true // <--- Create an Archive of the file
           }
         }
       }
@@ -84,7 +84,7 @@ Maven generates the coverage file in the `target` directory post unit test run.
             string(name: 'git_branch', value: "${env.GIT_BRANCH}"),
             string(name: 'copy_artifacts_job_name', value: "${env.JOB_NAME}"),
             string(name: 'copy_artifacts_build_number', value: "${env.BUILD_NUMBER}"),
-            string(name: 'copy_artifacts_filter', value: 'coverage.out') # <--- Pass the artifact as an argument to the SAST pipeline
+            string(name: 'copy_artifacts_filter', value: 'coverage.out') // <--- Pass the artifact as an argument to the SAST pipeline
           ]
 
           if (env.CHANGE_ID) {
