@@ -26,7 +26,7 @@ Maven generates the coverage file in the `target` directory post unit test run.
           steps {
             container('maven') {
               dir('java-server') {
-                sh 'mvn --no-transfer-progress test' // <--- Generate Test Coverage file
+                sh 'mvn --no-transfer-progress clean test jacoco:report' // <--- Generate Test Coverage file
                 archiveArtifacts artifacts: 'target/**/*', allowEmptyArchive: true // <--- Archive Test Coverage
               }
             }
