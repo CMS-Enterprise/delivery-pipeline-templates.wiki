@@ -14,9 +14,8 @@ The following pipeline templates are available in this catalog:
 
 The pipeline templates in this catalog are designed to be used by invoking them from another Jenkins Pipeline that will typically be a Multi-Branch Pipeline that runs when the source code of a project changes, and/or can run with different configurations for different branches.
 
-![](./static/images/Jenkins%20Delivery%20Pipelines%20-%20Architecture.png)
+![](https://github.com/CMS-Enterprise/delivery-pipeline-templates/blob/419aec7ae2da320b57a139d8331c96015f08708a/static/images/Jenkins%20Delivery%20Pipelines%20-%20Architecture.png)
 
-![](./static/images/Jenkins%20Delivery%20Pipelines%20-%20Sequence.png)
 
 ## Tools
 
