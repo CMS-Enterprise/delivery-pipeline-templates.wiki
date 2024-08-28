@@ -16,6 +16,7 @@ The pipeline templates in this catalog are designed to be used by invoking them 
 
 ![](https://github.com/CMS-Enterprise/delivery-pipeline-templates/blob/419aec7ae2da320b57a139d8331c96015f08708a/static/images/Jenkins%20Delivery%20Pipelines%20-%20Architecture.png)
 
+![](https://github.com/CMS-Enterprise/delivery-pipeline-templates/blob/419aec7ae2da320b57a139d8331c96015f08708a/static/images/Jenkins%20Delivery%20Pipelines%20-%20Sequence.png)
 
 ## Tools
 
