@@ -28,7 +28,7 @@ The pipeline templates in this catalog are designed to be used by invoking them 
 | SAST       | Scan Source        | SonarQube                                            |
 | Delivery   | Build Image        | Kaniko                                               |
 | Delivery   | Vulnerability Scan | Snyk                                                 |
-| Delivery   | Malware Scan       | ClamAV (to be replaced by TrendMicro when available) |
+| Delivery   | Malware Scan       | ClamAV                                               |
 | Delivery   | Publish Image      | Crane -> Artifactory                                 |
 | Deployment | Update Image Tags  | Kustomize                                            |
 | Deployment | Commit & Push      | Git -> ArgoCD                                        |
@@ -53,7 +53,7 @@ From the Jenkins dashboard, select "Pipeline Template Catalogs" and then click t
 
 Select the Branch or Tag that you want to utilize. Selecting the `main` branch will give you the latest version of the templates, however it could lead to breaking changes being automatically introduced during a future update. Selecting a "stable" version branch such as `v1` will give you a stable version of the templates that will not introduce breaking changes, but will be updated with bug and security fixes. Selecting a specific version tag such as `v1.0.0` will give you a specific version of the templates that will not be updated.
 
-![New Pipeline Catalog Source Control Options](./static/images/Catalog%20Source%20Control%20Options.png)
+![New Pipeline Catalog Source Control Options](https://github.com/CMS-Enterprise/delivery-pipeline-templates/blob/419aec7ae2da320b57a139d8331c96015f08708a/static/images/Catalog%20Source%20Control%20Options.png)
 
 Enter the URL of this repository (`https://github.com/CMS-Enterprise/delivery-pipeline-templates.git`) in the "Catalog source code repository location" section, and click Save.
 
